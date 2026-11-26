@@ -16,7 +16,7 @@ documentación, ejemplos de listas e incidencias.
 
 | Plataforma | Cómo instalarla |
 |---|---|
-| **iPhone y iPad** | Con [SideStore](#sidestore): añade el source y recibirás cada versión. |
+| **iPhone y iPad** | Con [FlareStore](#flarestore) (recomendado) o [SideStore](#sidestore): añade nuestro source y recibirás cada versión. |
 | **Apple TV** | Con [atvloadly](#apple-tv-atvloadly): añade el source y recibirás cada versión. O el IPA sin firmar de la [última versión](https://github.com/jopsis/InputStreamPlayer/releases/latest), que firmas con tu cuenta de Apple. |
 | **Mac** (Apple Silicon) | ZIP en la [última versión](https://github.com/jopsis/InputStreamPlayer/releases/latest). No está notarizada: [cómo abrirla](docs/releases_es.md#mac-con-apple-silicon). |
 | **Android y Google TV** | APK en la [última versión](https://github.com/jopsis/InputStreamPlayer/releases/latest); después se actualiza sola. Si dudas, el *universal*. |
@@ -25,13 +25,32 @@ Cada archivo lleva su SHA-256. Pasos detallados y verificación:
 [guía de instalación](docs/releases_es.md). Todas las versiones en
 [Releases](https://github.com/jopsis/InputStreamPlayer/releases).
 
+### Nuestro source
+
+FlareStore y SideStore leen el mismo source (formato AltStore):
+
+```
+https://isplayer.joplabs.app/sidestore/apps.json
+```
+
+### FlareStore
+
+Recomendado. [FlareStore](https://flarestore.app) firma e instala las apps
+directamente en el iPhone o el iPad, sin ordenador.
+
+1. Instala FlareStore siguiendo su
+   [guía para iOS y iPadOS](https://flarestore.app/guide/ios/) (necesita un
+   certificado de firma; la guía explica las opciones).
+2. En FlareStore, añade un repositorio (source) y pega la URL de arriba.
+3. Instala InputStream Player desde ese source. Activa en FlareStore los avisos
+   de versiones nuevas o la actualización automática para recibir cada versión.
+
 ### SideStore
 
-[![Añadir a SideStore](https://img.shields.io/badge/SideStore-A%C3%B1adir%20source-14B85C)](sidestore://source?url=https%3A%2F%2Fjopsis.github.io%2FInputStreamPlayer%2Fsidestore%2Fapps.json)
+[![Añadir a SideStore](https://img.shields.io/badge/SideStore-A%C3%B1adir%20source-14B85C)](sidestore://source?url=https%3A%2F%2Fisplayer.joplabs.app%2Fsidestore%2Fapps.json)
 
-Desde el iPhone, pulsa el botón; o en SideStore → Sources → **+**:
-`https://jopsis.github.io/InputStreamPlayer/sidestore/apps.json`.
-Instala antes [SideStore](https://docs.sidestore.io/docs/installation/install)
+Desde el iPhone, pulsa el botón; o en SideStore → Sources → **+** y pega la URL
+de arriba. Instala antes [SideStore](https://docs.sidestore.io/docs/installation/install)
 (mejor con [LiveContainer](https://livecontainer.github.io/docs/installation)).
 
 > **Con LiveContainer, activa «Corregir selector de archivos»** en los ajustes

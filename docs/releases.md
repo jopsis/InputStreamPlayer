@@ -10,7 +10,7 @@ Silicon Macs, native app), and **Android** (phone, Google TV and Android
 TV). In app drawers it shows up as **ISPlayer**. Each release includes
 (`X.Y.Z` is the version and `N` the build number):
 
-- `InputStreamPlayer-iOS-X.Y.Z-N-unsigned.ipa`: iPhone and iPad (SideStore/LiveContainer);
+- `InputStreamPlayer-iOS-X.Y.Z-N-unsigned.ipa`: iPhone and iPad (FlareStore, SideStore/LiveContainer);
 - `InputStreamPlayer-tvOS-X.Y.Z-N-unsigned.ipa`: Apple TV;
 - `InputStreamPlayer-macOS-X.Y.Z-N.zip`: native app for Apple Silicon Macs
   (see below);
@@ -42,6 +42,30 @@ received through other channels or files whose checksum does not match.
 
 ## Installing on iPhone and iPad
 
+There are two ways. Both read our source (AltStore format), so new versions
+show up without downloading anything by hand:
+
+```
+https://isplayer.joplabs.app/sidestore/apps.json
+```
+
+### FlareStore (recommended)
+
+[FlareStore](https://flarestore.app) signs and installs apps straight on the
+iPhone or iPad, without a computer. It needs a signing certificate; its guide
+explains the options.
+
+1. Install FlareStore following its
+   [iOS & iPadOS guide](https://flarestore.app/guide/ios/).
+2. In FlareStore, add a repository source and paste the URL above.
+3. Install InputStream Player from that source, and turn on update
+   notifications or auto-update for it.
+
+If you prefer, you can also import the IPA from this release into FlareStore
+(after verifying its checksum) and sign it there.
+
+### SideStore and LiveContainer
+
 Install InputStream Player through **SideStore** and run it inside
 **LiveContainer**. Before downloading a release, set up both tools using their
 official documentation:
@@ -49,11 +73,12 @@ official documentation:
 - [SideStore installation guide](https://docs.sidestore.io/docs/installation/install)
 - [LiveContainer installation guide with SideStore](https://livecontainer.github.io/docs/installation)
 
-Then download the IPA and its checksum from this release, verify the file, and
-import it into LiveContainer. Refer to LiveContainer's official guide for its
-requirements, compatibility, and import steps.
+Then add the source above in SideStore, or download the IPA and its checksum
+from this release, verify the file, and import it into LiveContainer. Refer to
+LiveContainer's official guide for its requirements, compatibility, and import
+steps.
 
-### Required LiveContainer setting: the file picker
+#### Required LiveContainer setting: the file picker
 
 If you plan to add playlists with **"From a file" -> "Choose file..."**, turn
 this on first or that option will not work:
@@ -82,13 +107,13 @@ usual: **from a URL** and **creating a playlist by hand**. If your playlist is
 in a file and you would rather not touch settings, upload it anywhere that
 gives a direct link and add it by URL.
 
-With the [SideStore source](../README.md#sidestore)
-you do not need to download anything by hand: new versions show up in SideStore.
+With [our source](../README.md#our-source) in FlareStore or SideStore you do
+not need to download anything by hand: new versions show up there.
 
 ## Apple TV
 
 The `InputStreamPlayer-tvOS-X.Y.Z-N-unsigned.ipa` IPA is unsigned. SideStore
-does not install Apple TV apps: you need to sign it with your own Apple account
+does not install Apple TV apps (FlareStore's Apple TV support is in beta): you need to sign it with your own Apple account
 and install it with the tool you use for that.
 
 ## Android (phone, Google TV and Android TV)

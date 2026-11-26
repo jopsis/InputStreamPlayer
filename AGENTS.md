@@ -33,7 +33,9 @@ proceso manual descrito más abajo.
      confírmalos o descártalos antes de ejecutarlo.
 3. Comprobar que GitHub Pages sirve el JSON actualizado:
    `https://jopsis.github.io/InputStreamPlayer/sidestore/apps.json` (puede
-   tardar uno o dos minutos en desplegarse tras el push).
+   tardar uno o dos minutos en desplegarse tras el push). La URL pública que
+   se documenta es la del dominio, `https://isplayer.joplabs.app/sidestore/apps.json`,
+   que redirige (302) a esa.
 4. Si cambia el `IPHONEOS_DEPLOYMENT_TARGET` del proyecto Xcode, actualizar la
    variable `min_os_version` en `sidestore/update-source.sh` a la vez.
 5. **Revisar la documentación pública** si la release cambia algo que se ve
@@ -73,13 +75,13 @@ no consulta la API de GitHub en directo.
 |---|---|
 | `sidestore/apps.json` | Source AltStore/SideStore, generado — no editar a mano |
 | `sidestore/update-source.sh` | Script que regenera `apps.json` desde `gh release list` |
-| `sidestore/index.html` | Página con el botón "Add to SideStore" (servida por GitHub Pages) |
+| `sidestore/index.html` | Página del source para FlareStore y SideStore, con el botón "Add to SideStore" (servida por GitHub Pages) |
 | `docs/releases.md` (inglés), `docs/releases_es.md` | Instrucciones de verificación/instalación para humanos |
 | `docs/atajos-mac.md` (inglés), `docs/atajos-mac_es.md` | Atajos de teclado y ratón de la app de Mac |
 | `docs/formatos-de-listas.md` (inglés), `docs/formatos-de-listas_es.md` | Referencia de los formatos de lista (M3U, JSON, catálogos, guía, catchup) |
 | `samples/` | Listas de ejemplo; `catalogo-vod.json` es el catálogo de películas y series |
 | `privacidad.md` | Política de privacidad (español e inglés en el mismo fichero) |
-| `README.md` (inglés, por defecto), `README_es.md` | Punto de entrada público (breve: descargas, SideStore, formatos); sin capturas, que viven en la web |
+| `README.md` (inglés, por defecto), `README_es.md` | Punto de entrada público (breve: descargas, FlareStore/SideStore, formatos); sin capturas, que viven en la web |
 
 ## Formato del source
 

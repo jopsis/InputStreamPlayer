@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>InputStream Player — SideStore source</title>
+<title>InputStream Player — iOS source (FlareStore, SideStore)</title>
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -27,6 +27,7 @@
     margin: 0 auto 1.25rem;
     box-shadow: 0 6px 24px rgba(20, 184, 92, 0.25);
   }
+  h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
   h1 { text-align: center; font-size: 1.6rem; margin: 0 0 0.4rem; }
   p.lead { text-align: center; opacity: 0.75; margin: 0 0 2rem; }
   .card {
@@ -72,24 +73,36 @@
 <body>
 <main>
   <img class="icon" src="../assets/icon.png" alt="InputStream Player icon">
-  <h1>InputStream Player on SideStore</h1>
-  <p class="lead">Install and update InputStream Player straight from SideStore, without downloading the IPA by hand on every release.</p>
+  <h1>InputStream Player source</h1>
+  <p class="lead">Install and update InputStream Player on iPhone and iPad from FlareStore or SideStore, without downloading the IPA by hand on every release.</p>
 
   <div class="card">
-    <a class="add-button" href="sidestore://source?url=https%3A%2F%2Fjopsis.github.io%2FInputStreamPlayer%2Fsidestore%2Fapps.json">
-      Add source to SideStore
-    </a>
-    <span class="url-box">https://jopsis.github.io/InputStreamPlayer/sidestore/apps.json</span>
+    <strong>Source URL</strong>
+    <span class="url-box">https://isplayer.joplabs.app/sidestore/apps.json</span>
   </div>
 
+  <h2>FlareStore (recommended)</h2>
+  <ol>
+    <li>Install <strong>FlareStore</strong> following its <a href="https://flarestore.app/guide/ios/">iOS &amp; iPadOS guide</a> (it needs a signing certificate; the guide explains the options).</li>
+    <li>In FlareStore, add a repository source and paste the URL above.</li>
+    <li>Install InputStream Player from that source, and turn on update notifications or auto-update for it.</li>
+  </ol>
+
+  <h2>SideStore</h2>
+  <div class="card">
+    <a class="add-button" href="sidestore://source?url=https%3A%2F%2Fisplayer.joplabs.app%2Fsidestore%2Fapps.json">
+      Add source to SideStore
+    </a>
+  </div>
   <p>If the button doesn't open SideStore automatically (for example, when you open this link outside Safari on iOS), add the source by hand:</p>
   <ol>
     <li>Open <strong>SideStore</strong> → <strong>Sources</strong> tab.</li>
     <li>Tap <strong>+</strong> → <strong>Add Source</strong>.</li>
     <li>Paste the URL above.</li>
   </ol>
+  <p>Before installing, check the prerequisites: <a href="https://docs.sidestore.io/docs/installation/install">installing SideStore</a> and, if you will run the app inside LiveContainer, <a href="https://livecontainer.github.io/docs/installation">installing LiveContainer with SideStore</a>.</p>
 
-  <p>Before installing, check the prerequisites: <a href="https://docs.sidestore.io/docs/installation/install">installing SideStore</a> and, if you will run the app inside LiveContainer, <a href="https://livecontainer.github.io/docs/installation">installing LiveContainer with SideStore</a>. Verification details and checksums in <a href="../docs/releases.md">docs/releases.md</a> (<a href="../docs/releases_es.md">español</a>).</p>
+  <p>Verification details and checksums in <a href="https://github.com/jopsis/InputStreamPlayer/blob/main/docs/releases.md">docs/releases.md</a> (<a href="https://github.com/jopsis/InputStreamPlayer/blob/main/docs/releases_es.md">español</a>).</p>
 
   <footer>
     InputStream Player ships no playlists, credentials or third-party keys.
