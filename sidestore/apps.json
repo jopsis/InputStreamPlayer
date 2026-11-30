@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.86",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.86/InputStreamPlayer-iOS-0.9.86-140-unsigned.ipa",
+          "size": 20461861,
+          "minOSVersion": "16.0",
+          "sha256": "adf1959b4acfe5c985d4b5737da71e653a8527bacaa65be963c253f874e3abd4",
+          "localizedDescription": "- Añadir una lista desde un fichero vuelve a funcionar en instalaciones en las que al pulsar «Abrir» no pasaba nada.\n- La app guarda su propia copia de la lista: si el fichero cambia, vuelve a elegirlo."
+        },
+        {
           "version": "0.9.85",
           "date": "2026-11-13",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.85/InputStreamPlayer-iOS-0.9.85-139-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "7578bed9e8dad63a60edb51a1f4dc1984ef104fec7db7122bc0888b3e85053d1",
           "localizedDescription": "**English**\n\n- Audio language preference; the chosen track is remembered per channel.\n\n**Español**\n\n- Preferencia de idioma de audio; la pista elegida se recuerda en cada canal."
-        },
-        {
-          "version": "0.5.32",
-          "date": "2026-09-24",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.5.32/InputStreamPlayer-iOS-0.5.32-39-unsigned.ipa",
-          "size": 15701042,
-          "minOSVersion": "16.0",
-          "sha256": "5780ecf96709bbc72c6d9d5ac36f1d4d8ce021d174afce35e2d1fb37e5827863",
-          "localizedDescription": "**English**\n\n- The release now includes an IPA for Apple Silicon Macs.\n\n**Español**\n\n- La release incluye una IPA para Mac con Apple Silicon."
         }
       ]
     }
