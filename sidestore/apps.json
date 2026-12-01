@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.87",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.87/InputStreamPlayer-iOS-0.9.87-141-unsigned.ipa",
+          "size": 20472594,
+          "minOSVersion": "16.0",
+          "sha256": "04df768364364acc3dc19c2955e81c1fb12d8501c10c228b23680d85e4061de2",
+          "localizedDescription": "- Las listas muy grandes cargan ahora sin agotar la memoria, y bastante más rápido.\n- Filtro por grupos en Emisiones y Colecciones (iOS y Android): elige uno o varios; se recuerda en cada aparato.\n- Android: si un vídeo se queda parado por culpa del sonido, la app prueba sola un modo de audio compatible. También se puede dejar siempre activado en los ajustes de audio.\n- Android: corregida la barra inferior en pantallas de móvil."
+        },
+        {
           "version": "0.9.86",
           "date": "2026-11-30",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.86/InputStreamPlayer-iOS-0.9.86-140-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "edf3007be697136ce66f3c15cbfeecf3a6523a40d812cd62953c510a8ae4224b",
           "localizedDescription": "**English**\n\n- \"System\" video engine by default; subtitles; Stremio add-ons section.\n\n**Español**\n\n- Motor de vídeo «Sistema» por defecto; subtítulos; sección de addons de Stremio."
-        },
-        {
-          "version": "0.5.33",
-          "date": "2026-09-25",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.5.33/InputStreamPlayer-iOS-0.5.33-40-unsigned.ipa",
-          "size": 15709683,
-          "minOSVersion": "16.0",
-          "sha256": "7578bed9e8dad63a60edb51a1f4dc1984ef104fec7db7122bc0888b3e85053d1",
-          "localizedDescription": "**English**\n\n- Audio language preference; the chosen track is remembered per channel.\n\n**Español**\n\n- Preferencia de idioma de audio; la pista elegida se recuerda en cada canal."
         }
       ]
     }
