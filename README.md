@@ -64,7 +64,7 @@ In [atvloadly](https://github.com/bitxeno/atvloadly), add this AltStore source a
 
 ## What it does
 
-- **Live TV** with a guide (XMLTV), remote-control zapping and catch-up.
+- **Live TV** with a guide (XMLTV), remote-control zapping, catch-up and, on iOS and Android, a filter to show only the groups you pick.
 - **Collections:** the movies and series from your lists in their own tab (it only appears when a list has them), filtered by movies or series and by group, with “Continue”, watched marks, favorites and recents.
 - **Internet radio:** a **Radio** tab with a public directory of stations from all over the world (search; filter by country, language, genre, quality; favorites and recents), plus the radios in your own lists. While it plays, pick the logo, **bars**, a **spectrum** or an oscilloscope **waveform**, always showing the station and what is playing.
 - **Stremio add-ons** and **Trakt** lists; OpenSubtitles built in. Got a Plex server? The [Plexio](https://plexio.stream/) Stremio add-on works with it.
@@ -77,7 +77,7 @@ In [atvloadly](https://github.com/bitxeno/atvloadly), add this AltStore source a
 - **Encrypted playlists** `.ispl`: encrypt them with the
   [web encryptor](https://isplayer.joplabs.app/encrypt/) and share only the
   address and a key.
-- **Android:** ExoPlayer and mpv engines, your choice.
+- **Android:** ExoPlayer and mpv engines, your choice. If a video stalls because of the audio output, the app switches to a compatible audio mode by itself.
 - **English and Spanish** interface: it follows the system language (English if
   yours isn't available) and can be changed in Preferences.
 

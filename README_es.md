@@ -64,7 +64,7 @@ En [atvloadly](https://github.com/bitxeno/atvloadly), añade este source AltStor
 
 ## Qué hace
 
-- **TV en directo** con guía (XMLTV), zapping con el mando y catch-up.
+- **TV en directo** con guía (XMLTV), zapping con el mando, catch-up y, en iOS y Android, un filtro para ver solo los grupos que elijas.
 - **Colecciones:** las películas y series de tus listas en su propia pestaña (solo aparece si alguna lista las trae), con filtro por películas o series y por grupo, «Continuar», marcas de visto, favoritos y recientes.
 - **Radio por internet:** una pestaña **Radio** con un directorio público de emisoras de todo el mundo (búsqueda; filtros por país, idioma, género y calidad; favoritas y recientes), más las radios de tus propias listas. Mientras suena, elige el logo, **barras**, un **espectro** o una **onda** de osciloscopio, siempre con la emisora y lo que suena.
 - **Add-ons de Stremio** y listas de **Trakt**; OpenSubtitles de serie. ¿Tienes un servidor Plex? El add-on de Stremio [Plexio](https://plexio.stream/) funciona con él.
@@ -77,7 +77,7 @@ En [atvloadly](https://github.com/bitxeno/atvloadly), añade este source AltStor
 - **Listas cifradas** `.ispl`: cífralas en el
   [cifrador web](https://isplayer.joplabs.app/es/cifrar/) y comparte solo la
   dirección y una clave.
-- **Android:** motores ExoPlayer y mpv, a elegir.
+- **Android:** motores ExoPlayer y mpv, a elegir. Si un vídeo se queda parado por la salida de audio, la app pasa sola a un modo de audio compatible.
 - **Interfaz en español e inglés:** sigue el idioma del sistema (inglés si el
   tuyo no está) y se cambia en Preferencias.
 
