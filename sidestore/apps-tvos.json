@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.88",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.88/InputStreamPlayer-tvOS-0.9.88-142-unsigned.ipa",
+          "size": 19574513,
+          "minOSVersion": "16.0",
+          "sha256": "50071ebb7e8b5bebb3a6b80e6d5bd883d1566931393d9796ffcf8cf0408bdf22",
+          "localizedDescription": "Nueva función en pruebas: Descargas.\n\n- Descarga películas y series de tus colecciones y de los addons para verlas sin conexión.\n- Controla el espacio: nunca deja menos del 5 % libre del aparato y avisa si una descarga se pausa por falta de espacio.\n- Pantalla «Descargas» en Ajustes: pausa, reanuda y borra una descarga, lo ya visto o todo. Filtro «Descargado» en Colecciones.\n- Se pueden bajar ficheros de vídeo y listas HLS sin protección; los directos y los contenidos con DRM no.\n\nEs una función nueva y queremos saber qué tal te funciona, sobre todo con descargas largas, con poco espacio libre y con la app en segundo plano."
+        },
+        {
           "version": "0.9.87",
           "date": "2026-12-01",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.87/InputStreamPlayer-tvOS-0.9.87-141-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "473ec4e74ab0fa7918edb4e76c88c6572094e25881deecaaf4fea747c9aed14b",
           "localizedDescription": "**English**\n\n- More Stremio add-ons are accepted.\n\n**Español**\n\n- Se aceptan más addons de Stremio."
-        },
-        {
-          "version": "0.5.34",
-          "date": "2026-09-25",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.5.34/InputStreamPlayer-tvOS-0.5.34-41-unsigned.ipa",
-          "size": 18262699,
-          "minOSVersion": "16.0",
-          "sha256": "d1a6da2ea99905535d5ad167153cdf686bdfcfd2c881ad9e9a0405b4191a72d0",
-          "localizedDescription": "**English**\n\n- \"System\" video engine by default; subtitles; Stremio add-ons section.\n\n**Español**\n\n- Motor de vídeo «Sistema» por defecto; subtítulos; sección de addons de Stremio."
         }
       ]
     }
