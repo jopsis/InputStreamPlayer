@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.90",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.90/InputStreamPlayer-iOS-0.9.90-144-unsigned.ipa",
+          "size": 20836346,
+          "minOSVersion": "16.0",
+          "sha256": "fb8039ee4e4b63c32858493e0fcee16bf12345d5990a7e7995235692a79238b3",
+          "localizedDescription": "Novedad: soporte de addons de Usenet. Los enlaces de los addons de Usenet ahora se reproducen en streaming, con búsqueda y saltos, usando un cliente NNTP integrado (conexión cifrada obligatoria). Admite ficheros sueltos, nombres ofuscados y RAR sin comprimir. Estos enlaces no se pueden descargar para ver sin conexión. Es una función nueva: si algún enlace no funciona, cuéntanoslo."
+        },
+        {
           "version": "0.9.89",
           "date": "2026-12-02",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.89/InputStreamPlayer-iOS-0.9.89-143-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "83b79f99d621b5fc7a47456d6e8b26d4007f82592140eb0f6cbf00bf0276cc58",
           "localizedDescription": "**English**\n\n- Cinemeta included; add-ons that only provide links are accepted.\n\n**Español**\n\n- Cinemeta incluido; se aceptan addons que solo dan enlaces."
-        },
-        {
-          "version": "0.5.36",
-          "date": "2026-09-25",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.5.36/InputStreamPlayer-iOS-0.5.36-43-unsigned.ipa",
-          "size": 15917889,
-          "minOSVersion": "16.0",
-          "sha256": "69bd6992395aa44e1b9a3d5e8894883eb812626403d3618dc2c2b9a21633abfd",
-          "localizedDescription": "**English**\n\n- Fixed: some channels with addresses without an extension did not open.\n\n**Español**\n\n- Arreglado: algunos canales con direcciones sin extensión no abrían."
         }
       ]
     }
