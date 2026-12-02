@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.89",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.89/InputStreamPlayer-iOS-0.9.89-143-unsigned.ipa",
+          "size": 20646747,
+          "minOSVersion": "16.0",
+          "sha256": "9edeab36a93146a5a87fd51f2fd9529c86e10eb3bad9b1a188ef1e5687913c06",
+          "localizedDescription": "Arreglo en Descargas.\n\n- Al descargar un enlace de un addon, todos los enlaces del mismo vídeo mostraban «Descargando». Ahora cada enlace muestra solo el estado de su descarga.\n- El botón de descargar de arriba, junto a «Reproducir», baja solo la mejor versión según los filtros aplicados; el de cada fila, ese enlace.\n- Si el vídeo ya tiene otra versión descargada o en curso, la app lo avisa.\n- Las descargas hechas con la versión anterior siguen disponibles en Ajustes → Descargas, pero ya no muestran su estado en la ficha del addon.\n\nSeguimos queriendo tu opinión sobre las descargas: cuéntanos qué tal van, sobre todo con descargas largas y poco espacio libre."
+        },
+        {
           "version": "0.9.88",
           "date": "2026-12-02",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.88/InputStreamPlayer-iOS-0.9.88-142-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "69bd6992395aa44e1b9a3d5e8894883eb812626403d3618dc2c2b9a21633abfd",
           "localizedDescription": "**English**\n\n- Fixed: some channels with addresses without an extension did not open.\n\n**Español**\n\n- Arreglado: algunos canales con direcciones sin extensión no abrían."
-        },
-        {
-          "version": "0.5.35",
-          "date": "2026-09-25",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.5.35/InputStreamPlayer-iOS-0.5.35-42-unsigned.ipa",
-          "size": 15917170,
-          "minOSVersion": "16.0",
-          "sha256": "ba0bf359e744da07d0355fac0f3c70ee5ac06067597094ee196e9f59345ce605",
-          "localizedDescription": "**English**\n\n- More Stremio add-ons are accepted.\n\n**Español**\n\n- Se aceptan más addons de Stremio."
         }
       ]
     }
