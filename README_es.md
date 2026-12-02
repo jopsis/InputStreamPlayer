@@ -67,7 +67,7 @@ En [atvloadly](https://github.com/bitxeno/atvloadly), añade este source AltStor
 - **TV en directo** con guía (XMLTV), zapping con el mando, catch-up y, en iOS y Android, un filtro para ver solo los grupos que elijas.
 - **Colecciones:** las películas y series de tus listas en su propia pestaña (solo aparece si alguna lista las trae), con filtro por películas o series y por grupo, «Continuar», marcas de visto, favoritos y recientes.
 - **Radio por internet:** una pestaña **Radio** con un directorio público de emisoras de todo el mundo (búsqueda; filtros por país, idioma, género y calidad; favoritas y recientes), más las radios de tus propias listas. Mientras suena, elige el logo, **barras**, un **espectro** o una **onda** de osciloscopio, siempre con la emisora y lo que suena.
-- **Add-ons de Stremio** y listas de **Trakt**; OpenSubtitles de serie. ¿Tienes un servidor Plex? El add-on de Stremio [Plexio](https://plexio.stream/) funciona con él.
+- **Add-ons de Stremio** (también los de **Usenet**, en streaming con un cliente NNTP propio) y listas de **Trakt**; OpenSubtitles de serie. ¿Tienes un servidor Plex? El add-on de Stremio [Plexio](https://plexio.stream/) funciona con él.
 - **Imagen en imagen (PiP)** en iPhone, iPad, Mac y teléfonos y tabletas Android: sigue viendo en una ventana flotante mientras usas otras apps.
 - **Controles en la pantalla de bloqueo:** con la pantalla apagada, pausa, reanuda o salta al canal o la emisora siguiente o anterior desde la pantalla de bloqueo, la notificación, los auriculares o el coche — en TV, addons y radio.
 - **Favoritos, recientes y Multiview** (hasta cuatro canales a la vez). Los favoritos —canales, películas, series y emisoras de radio— se sincronizan entre tus aparatos.

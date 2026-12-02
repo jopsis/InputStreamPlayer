@@ -67,7 +67,7 @@ In [atvloadly](https://github.com/bitxeno/atvloadly), add this AltStore source a
 - **Live TV** with a guide (XMLTV), remote-control zapping, catch-up and, on iOS and Android, a filter to show only the groups you pick.
 - **Collections:** the movies and series from your lists in their own tab (it only appears when a list has them), filtered by movies or series and by group, with “Continue”, watched marks, favorites and recents.
 - **Internet radio:** a **Radio** tab with a public directory of stations from all over the world (search; filter by country, language, genre, quality; favorites and recents), plus the radios in your own lists. While it plays, pick the logo, **bars**, a **spectrum** or an oscilloscope **waveform**, always showing the station and what is playing.
-- **Stremio add-ons** and **Trakt** lists; OpenSubtitles built in. Got a Plex server? The [Plexio](https://plexio.stream/) Stremio add-on works with it.
+- **Stremio add-ons** (including **Usenet** add-ons, streamed with a built-in NNTP client) and **Trakt** lists; OpenSubtitles built in. Got a Plex server? The [Plexio](https://plexio.stream/) Stremio add-on works with it.
 - **Picture in Picture** on iPhone, iPad, Mac and Android phones and tablets: keep watching in a floating window while you use other apps.
 - **Lock-screen controls:** with the screen off, pause, resume or skip to the next or previous channel or station from the lock screen, the notification, headphones or the car — for TV, add-ons and radio.
 - **Favorites, recents and Multiview** (up to four channels at once). Favorites — channels, movies, series and radio stations — sync across your devices.
