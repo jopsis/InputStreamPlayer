@@ -7,7 +7,8 @@ repositorio. La más reciente está siempre en
 
 InputStream Player está disponible para **iOS**, **tvOS**, **macOS** (Mac con
 Apple Silicon, app nativa) y **Android** (móvil, Google TV y Android
-TV). En los cajones de aplicaciones aparece como **ISPlayer**. Cada release
+TV). En los cajones de aplicaciones aparece como **ISPlayer**. Reproduce tus propias listas y los add-ons de
+Stremio y de Usenet, en streaming. Cada release
 incluye (`X.Y.Z` es la versión y `N`, el número de build):
 
 - `InputStreamPlayer-iOS-X.Y.Z-N-unsigned.ipa`: iPhone y iPad (FlareStore, SideStore/LiveContainer);

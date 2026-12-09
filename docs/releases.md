@@ -7,7 +7,8 @@ most recent one is always at
 
 InputStream Player is available for **iOS**, **tvOS**, **macOS** (Apple
 Silicon Macs, native app), and **Android** (phone, Google TV and Android
-TV). In app drawers it shows up as **ISPlayer**. Each release includes
+TV). In app drawers it shows up as **ISPlayer**. It plays your own playlists
+and Stremio and Usenet add-ons, streamed. Each release includes
 (`X.Y.Z` is the version and `N` the build number):
 
 - `InputStreamPlayer-iOS-X.Y.Z-N-unsigned.ipa`: iPhone and iPad (FlareStore, SideStore/LiveContainer);
