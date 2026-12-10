@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.92",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.92/InputStreamPlayer-tvOS-0.9.92-146-unsigned.ipa",
+          "size": 19836930,
+          "minOSVersion": "16.0",
+          "sha256": "801baf9af294cd24d07af0e73af4e4f311e3a5545a3bd28f1ec2c18a2ce3105b",
+          "localizedDescription": "Novedad: los addons que sirven enlaces de debrid cifrados ya se reproducen. La app descifra el vídeo mientras lo reproduce, con búsqueda y saltos. La clave no se guarda en disco ni aparece en los registros. Estos enlaces no se pueden descargar para verlos sin conexión. Si algún enlace no funciona, cuéntanoslo, y si el addon muestra un código de error, indícanoslo."
+        },
+        {
           "version": "0.9.91",
           "date": "2026-12-09",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.91/InputStreamPlayer-tvOS-0.9.91-145-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "88554391d0268f559887966e7f6892cf80a7bed61f5a2e2bcefa13b2a40eeb0c",
           "localizedDescription": "**English**\n\n- Fixed: some DASH channels that redirect to the real manifest did not open.\n\n**Español**\n\n- Arreglado: algunos canales DASH que redirigen al manifiesto real no abrían."
-        },
-        {
-          "version": "0.5.38",
-          "date": "2026-09-26",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.5.38/InputStreamPlayer-tvOS-0.5.38-45-unsigned.ipa",
-          "size": 18319052,
-          "minOSVersion": "16.0",
-          "sha256": "2deae9f564f050862ee0070c760bec38443aaed58243218233c7b1a39b89bbfc",
-          "localizedDescription": "**English**\n\n- Add-ons can be turned on and off.\n\n**Español**\n\n- Los addons se pueden activar y desactivar."
         }
       ]
     }

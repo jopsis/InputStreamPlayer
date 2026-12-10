@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.92",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.92/InputStreamPlayer-iOS-0.9.92-146-unsigned.ipa",
+          "size": 20915353,
+          "minOSVersion": "16.0",
+          "sha256": "41ab4799b570e32c4dbff2a4b096b93b5c8f928e840116120f9e3e435e558e21",
+          "localizedDescription": "Novedad: los addons que sirven enlaces de debrid cifrados ya se reproducen. La app descifra el vídeo mientras lo reproduce, con búsqueda y saltos. La clave no se guarda en disco ni aparece en los registros. Estos enlaces no se pueden descargar para verlos sin conexión. Si algún enlace no funciona, cuéntanoslo, y si el addon muestra un código de error, indícanoslo."
+        },
+        {
           "version": "0.9.91",
           "date": "2026-12-09",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.91/InputStreamPlayer-iOS-0.9.91-145-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "a217a273d6e613504a00dbc69306ed119144ffa71223ae5c6aa7316d873800b4",
           "localizedDescription": "**English**\n\n- Fixed: some DASH channels that redirect to the real manifest did not open.\n\n**Español**\n\n- Arreglado: algunos canales DASH que redirigen al manifiesto real no abrían."
-        },
-        {
-          "version": "0.5.38",
-          "date": "2026-09-26",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.5.38/InputStreamPlayer-iOS-0.5.38-45-unsigned.ipa",
-          "size": 15965612,
-          "minOSVersion": "16.0",
-          "sha256": "bff5d7e71b7a85c0cbd70a7005e6f505d46612419fe86680a7a9a126ff5e906b",
-          "localizedDescription": "**English**\n\n- Add-ons can be turned on and off.\n\n**Español**\n\n- Los addons se pueden activar y desactivar."
         }
       ]
     }
