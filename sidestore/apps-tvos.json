@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.94",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.94/InputStreamPlayer-tvOS-0.9.94-148-unsigned.ipa",
+          "size": 20176162,
+          "minOSVersion": "16.0",
+          "sha256": "237d7ecc5b649cbbc031901f1c18b29b87a215c82a720ab04469bc312489b210",
+          "localizedDescription": "Ahora puedes elegir el tema de la app en Preferencias → Apariencia: Oscuro (por defecto), Claro o Sistema, que sigue el ajuste de tu aparato. El tema se sincroniza entre tus aparatos igual que el color de acento, y la app de Apple TV también tiene ya tema claro. En iPhone y iPad, la ficha de un título deja la imagen despejada con un botón de volver más discreto, y las opciones de idioma se ven mejor alineadas."
+        },
+        {
           "version": "0.9.93",
           "date": "2026-12-11",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.93/InputStreamPlayer-tvOS-0.9.93-147-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "3dcdc273831d3700e45f94968c8eeea5adba215eec229030ac71a768b82e72ca",
           "localizedDescription": "**English**\n\n- Watched marks, Continue and Watch later in Addons (iOS and tvOS).\n\n**Español**\n\n- Marcas de visto, «Seguir viendo» y «Ver más tarde» en Addons (iOS y tvOS)."
-        },
-        {
-          "version": "0.6.0",
-          "date": "2026-09-27",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.6.0/InputStreamPlayer-tvOS-0.6.0-47-unsigned.ipa",
-          "size": 18339523,
-          "minOSVersion": "16.0",
-          "sha256": "6db657f25fbc871ae017ab1537e5f96cb27f37093aa42b637d94b1297b71ac6e",
-          "localizedDescription": "**English**\n\n- New look and navigation for iOS and tvOS (Liquid Glass).\n\n**Español**\n\n- Nuevo aspecto y navegación para iOS y tvOS (Liquid Glass)."
         }
       ]
     }

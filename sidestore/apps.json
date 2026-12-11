@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.94",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.94/InputStreamPlayer-iOS-0.9.94-148-unsigned.ipa",
+          "size": 21249652,
+          "minOSVersion": "16.0",
+          "sha256": "a73051c177cd3a761fdae0e549a8ffcfd3da4aa3a97a083ec847cf56e9b3c2eb",
+          "localizedDescription": "Ahora puedes elegir el tema de la app en Preferencias → Apariencia: Oscuro (por defecto), Claro o Sistema, que sigue el ajuste de tu aparato. El tema se sincroniza entre tus aparatos igual que el color de acento, y la app de Apple TV también tiene ya tema claro. En iPhone y iPad, la ficha de un título deja la imagen despejada con un botón de volver más discreto, y las opciones de idioma se ven mejor alineadas."
+        },
+        {
           "version": "0.9.93",
           "date": "2026-12-11",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.93/InputStreamPlayer-iOS-0.9.93-147-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "d324bcedb36dea3bee769a421c4acccd3e1bea2ab2fc824bc5e08bfc5bc4e60e",
           "localizedDescription": "**English**\n\n- Watched marks, Continue and Watch later in Addons (iOS and tvOS).\n\n**Español**\n\n- Marcas de visto, «Seguir viendo» y «Ver más tarde» en Addons (iOS y tvOS)."
-        },
-        {
-          "version": "0.6.0",
-          "date": "2026-09-27",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.6.0/InputStreamPlayer-iOS-0.6.0-47-unsigned.ipa",
-          "size": 16001536,
-          "minOSVersion": "16.0",
-          "sha256": "407f7eb30dcfbafeaf49a8660aeb6ed7a8d73132eb80ac02602015ca2abebb15",
-          "localizedDescription": "**English**\n\n- New look and navigation for iOS and tvOS (Liquid Glass).\n\n**Español**\n\n- Nuevo aspecto y navegación para iOS y tvOS (Liquid Glass)."
         }
       ]
     }
