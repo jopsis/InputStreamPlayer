@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.95",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.95/InputStreamPlayer-tvOS-0.9.95-149-unsigned.ipa",
+          "size": 20176162,
+          "minOSVersion": "16.0",
+          "sha256": "44cabde87bf819ec9b29ce331bd600ce7a3785bba0445ecde7d70013718f99b8",
+          "localizedDescription": "En Android TV y Google TV la app abre ahora en la interfaz clásica, más cómoda con el mando, y su contenido ocupa todo el ancho de la pantalla. Si preferías el centro multimedia, puedes volver a elegirlo en Ajustes → Preferencias."
+        },
+        {
           "version": "0.9.94",
           "date": "2026-12-11",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.94/InputStreamPlayer-tvOS-0.9.94-148-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "204e3b6902ad8f394a3e2e1838d1f4c6a9379d1a5064653edb78c08e4d81fcbc",
           "localizedDescription": "**English**\n\n- Fixed Trakt connection failing after authorizing on iPhone.\n\n**Español**\n\n- Arreglado el fallo al conectar Trakt en el iPhone tras autorizar."
-        },
-        {
-          "version": "0.7.0",
-          "date": "2026-09-28",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.7.0/InputStreamPlayer-tvOS-0.7.0-48-unsigned.ipa",
-          "size": 18638178,
-          "minOSVersion": "16.0",
-          "sha256": "3dcdc273831d3700e45f94968c8eeea5adba215eec229030ac71a768b82e72ca",
-          "localizedDescription": "**English**\n\n- Watched marks, Continue and Watch later in Addons (iOS and tvOS).\n\n**Español**\n\n- Marcas de visto, «Seguir viendo» y «Ver más tarde» en Addons (iOS y tvOS)."
         }
       ]
     }
