@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.93",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.93/InputStreamPlayer-iOS-0.9.93-147-unsigned.ipa",
+          "size": 21238401,
+          "minOSVersion": "16.0",
+          "sha256": "ae1f89c983124cf43acf7a1de3f1d9662613f0fc29d184b3cea4b5928da470db",
+          "localizedDescription": "Nuevo diseño de la app en todas las plataformas: fondos negros y grises con color de acento a elegir, Inicio con títulos destacados y «Continuar viendo», ficha de título renovada, búsqueda con resultados mientras escribes, filtros más sencillos, insignias de calidad en los enlaces de los addons y mensajes de error más claros. En Android, Emisiones abre mucho más rápido. Si algo no se ve bien en tu aparato, cuéntanoslo."
+        },
+        {
           "version": "0.9.92",
           "date": "2026-12-10",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.92/InputStreamPlayer-iOS-0.9.92-146-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "407f7eb30dcfbafeaf49a8660aeb6ed7a8d73132eb80ac02602015ca2abebb15",
           "localizedDescription": "**English**\n\n- New look and navigation for iOS and tvOS (Liquid Glass).\n\n**Español**\n\n- Nuevo aspecto y navegación para iOS y tvOS (Liquid Glass)."
-        },
-        {
-          "version": "0.5.39",
-          "date": "2026-09-27",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.5.39/InputStreamPlayer-iOS-0.5.39-46-unsigned.ipa",
-          "size": 15967009,
-          "minOSVersion": "16.0",
-          "sha256": "a217a273d6e613504a00dbc69306ed119144ffa71223ae5c6aa7316d873800b4",
-          "localizedDescription": "**English**\n\n- Fixed: some DASH channels that redirect to the real manifest did not open.\n\n**Español**\n\n- Arreglado: algunos canales DASH que redirigen al manifiesto real no abrían."
         }
       ]
     }
