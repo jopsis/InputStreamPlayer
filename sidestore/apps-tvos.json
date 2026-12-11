@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.96",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.96/InputStreamPlayer-tvOS-0.9.96-150-unsigned.ipa",
+          "size": 20176162,
+          "minOSVersion": "16.0",
+          "sha256": "d97a98cc84a5557b21abe9f47779e6ecdfbf13a92e0f743428a46d326a9d222d",
+          "localizedDescription": "Arreglo importante en Android, sobre todo en televisores: la app se cerraba al entrar en Emisiones con la vista de tarjetas cuando algún canal no tenía guía. En iPhone y iPad, el botón de búsqueda de Inicio queda ahora arriba, alineado con el resto de pantallas."
+        },
+        {
           "version": "0.9.95",
           "date": "2026-12-11",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.95/InputStreamPlayer-tvOS-0.9.95-149-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "208fc191525b3f40e381d0892784bab3b1153db345297af5fb61f8bc43bdfe65",
           "localizedDescription": "**English**\n\n- Fixed the \"cancelled\" error when connecting Trakt on iPhone.\n\n**Español**\n\n- Arreglado el error «cancelled» al conectar Trakt en el iPhone."
-        },
-        {
-          "version": "0.7.1",
-          "date": "2026-09-28",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.7.1/InputStreamPlayer-tvOS-0.7.1-49-unsigned.ipa",
-          "size": 18638987,
-          "minOSVersion": "16.0",
-          "sha256": "204e3b6902ad8f394a3e2e1838d1f4c6a9379d1a5064653edb78c08e4d81fcbc",
-          "localizedDescription": "**English**\n\n- Fixed Trakt connection failing after authorizing on iPhone.\n\n**Español**\n\n- Arreglado el fallo al conectar Trakt en el iPhone tras autorizar."
         }
       ]
     }
