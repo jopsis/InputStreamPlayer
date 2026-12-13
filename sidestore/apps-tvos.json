@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.97",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.97/InputStreamPlayer-tvOS-0.9.97-151-unsigned.ipa",
+          "size": 20176162,
+          "minOSVersion": "16.0",
+          "sha256": "e66f0487a60de1c46971f4e3f7f1beebebc40a7071221ca0020c455f058d9394",
+          "localizedDescription": "Arreglo en Android: los enlaces de Usenet no se reproducían en la versión publicada de la app. Ahora funcionan, también en televisores y dispositivos de 32 bits. Si algún enlace de Usenet sigue sin reproducirse, cuéntanoslo."
+        },
+        {
           "version": "0.9.96",
           "date": "2026-12-11",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.96/InputStreamPlayer-tvOS-0.9.96-150-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "9e2cd499bb62fbfe9f064df261ff5991865134ea0744df75bb3b3bea093deb3b",
           "localizedDescription": "**English**\n\n- New Android and Google TV app. More stable encrypted live HLS.\n\n**Español**\n\n- Nueva app de Android y Google TV. HLS cifrado en directo más estable."
-        },
-        {
-          "version": "0.7.2",
-          "date": "2026-09-28",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.7.2/InputStreamPlayer-tvOS-0.7.2-50-unsigned.ipa",
-          "size": 18646160,
-          "minOSVersion": "16.0",
-          "sha256": "208fc191525b3f40e381d0892784bab3b1153db345297af5fb61f8bc43bdfe65",
-          "localizedDescription": "**English**\n\n- Fixed the \"cancelled\" error when connecting Trakt on iPhone.\n\n**Español**\n\n- Arreglado el error «cancelled» al conectar Trakt en el iPhone."
         }
       ]
     }
