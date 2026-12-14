@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.98",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.98/InputStreamPlayer-iOS-0.9.98-152-unsigned.ipa",
+          "size": 21250458,
+          "minOSVersion": "16.0",
+          "sha256": "180a278869acddefbdde5111a91638d4cebea8aa7e56a20766c6738c6921f54a",
+          "localizedDescription": "Arreglo en Apple TV: con el foco en el menú lateral, pulsar derecha ahora pasa siempre al contenido (antes no se movía en Inicio y en Emisiones). En Android se mejora la detección de problemas internos de la app para poder diagnosticar antes cualquier fallo."
+        },
+        {
           "version": "0.9.97",
           "date": "2026-12-13",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.97/InputStreamPlayer-iOS-0.9.97-151-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "b2f534a421336cec374fed19d5183346a80100822b520103e1098c42d702852e",
           "localizedDescription": "**English**\n\n- Android: picture quality selector, system rendering and faster HLS start.\n\n**Español**\n\n- Android: selector de calidad de imagen, renderizado por sistema y arranque de HLS más rápido."
-        },
-        {
-          "version": "0.8.0",
-          "date": "2026-09-29",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.8.0/InputStreamPlayer-iOS-0.8.0-51-unsigned.ipa",
-          "size": 16369461,
-          "minOSVersion": "16.0",
-          "sha256": "48557fb0d0ce129b78990ed52a090446d939b7828355cd294a04a8eb858f7bfb",
-          "localizedDescription": "**English**\n\n- New Android and Google TV app. More stable encrypted live HLS.\n\n**Español**\n\n- Nueva app de Android y Google TV. HLS cifrado en directo más estable."
         }
       ]
     }
