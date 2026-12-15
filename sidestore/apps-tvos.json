@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.9.99",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.99/InputStreamPlayer-tvOS-0.9.99-153-unsigned.ipa",
+          "size": 20187335,
+          "minOSVersion": "16.0",
+          "sha256": "25e49d27ad4fe60da52aece69c22d7e7ea5e14d26e94aebd13e2c6430aea0c25",
+          "localizedDescription": "Nueva opción en Preferencias: al terminar un capítulo de una serie, reproducir el siguiente automáticamente (desactivada por defecto). Disponible en Android, iOS, tvOS y Mac."
+        },
+        {
           "version": "0.9.98",
           "date": "2026-12-14",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.98/InputStreamPlayer-tvOS-0.9.98-152-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "eab6f8ee58d074bd35423cdcd7f0298679233ab53293ee136c65bf4a8b69e26e",
           "localizedDescription": "**English**\n\n- Android: the screen stays on while playing; fixed stretched video and a Dolby Vision case with no picture.\n\n**Español**\n\n- Android: la pantalla se queda encendida al reproducir; arreglados el vídeo estirado y un caso de Dolby Vision sin imagen."
-        },
-        {
-          "version": "0.8.2",
-          "date": "2026-09-29",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.8.2/InputStreamPlayer-tvOS-0.8.2-52-unsigned.ipa",
-          "size": 18678418,
-          "minOSVersion": "16.0",
-          "sha256": "e8553d16d81251bdc9cbfdf1fe5949489e2710f5d15ac1f3fa3ca3c47bffc384",
-          "localizedDescription": "**English**\n\n- Android: picture quality selector, system rendering and faster HLS start.\n\n**Español**\n\n- Android: selector de calidad de imagen, renderizado por sistema y arranque de HLS más rápido."
         }
       ]
     }
