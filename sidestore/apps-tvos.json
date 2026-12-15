@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.10.01",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.01/InputStreamPlayer-tvOS-0.10.01-154-unsigned.ipa",
+          "size": 20197959,
+          "minOSVersion": "16.0",
+          "sha256": "1011383394c875c7c4f5f2d61ee07c1c16611f82538d1d6b5736123f7350bfa8",
+          "localizedDescription": "Apple TV: menú lateral nativo en tvOS 18 o superior, con foco corregido al entrar en Ajustes. Mismo contenido y secciones que antes."
+        },
+        {
           "version": "0.9.99",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.99/InputStreamPlayer-tvOS-0.9.99-153-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "3e89ac9bc79e46f41a90cf837cbc30bf90147f53856ea0959368f0134096755f",
           "localizedDescription": "**English**\n\n- Android: \"Loading channels\" while lists load. Format shown on each card. Remote-control seek bar.\n\n**Español**\n\n- Android: «Cargando canales» mientras se leen las listas. Formato en cada tarjeta. Barra de tiempo con el mando."
-        },
-        {
-          "version": "0.8.3",
-          "date": "2026-09-29",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.8.3/InputStreamPlayer-tvOS-0.8.3-53-unsigned.ipa",
-          "size": 18678418,
-          "minOSVersion": "16.0",
-          "sha256": "eab6f8ee58d074bd35423cdcd7f0298679233ab53293ee136c65bf4a8b69e26e",
-          "localizedDescription": "**English**\n\n- Android: the screen stays on while playing; fixed stretched video and a Dolby Vision case with no picture.\n\n**Español**\n\n- Android: la pantalla se queda encendida al reproducir; arreglados el vídeo estirado y un caso de Dolby Vision sin imagen."
         }
       ]
     }
