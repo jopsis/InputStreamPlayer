@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.10.02",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.02/InputStreamPlayer-iOS-0.10.02-155-unsigned.ipa",
+          "size": 21258781,
+          "minOSVersion": "16.0",
+          "sha256": "0ec2eb75bceccb6c461f6dfecbc8e91d290364ceeaaf61bf757a58fc943a89e2",
+          "localizedDescription": "Corregido: al abrir una ficha desde la búsqueda ya no aparece una barra superior sobre la imagen; queda solo el botón de volver."
+        },
+        {
           "version": "0.10.01",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.01/InputStreamPlayer-iOS-0.10.01-154-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "055a176a70c3728bcc0c0c5ab782ef7a7769f1fdb65a8e644da3bd19275a0a60",
           "localizedDescription": "**English**\n\n- Settings → Updates → \"Check for updates\"; the updater now explains errors.\n\n**Español**\n\n- Ajustes → Actualizaciones → «Buscar actualizaciones»; el actualizador explica ahora los errores."
-        },
-        {
-          "version": "0.9.0",
-          "date": "2026-09-30",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.0/InputStreamPlayer-iOS-0.9.0-54-unsigned.ipa",
-          "size": 16368569,
-          "minOSVersion": "16.0",
-          "sha256": "b6c8ee3732dd578fd9cc5d3711c842f3b5ef2ff4e838fa05d4fb5819ff7cb0fa",
-          "localizedDescription": "**English**\n\n- Android: \"Loading channels\" while lists load. Format shown on each card. Remote-control seek bar.\n\n**Español**\n\n- Android: «Cargando canales» mientras se leen las listas. Formato en cada tarjeta. Barra de tiempo con el mando."
         }
       ]
     }
