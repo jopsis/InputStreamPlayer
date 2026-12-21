@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.10.03",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.03/InputStreamPlayer-iOS-0.10.03-156-unsigned.ipa",
+          "size": 21275240,
+          "minOSVersion": "16.0",
+          "sha256": "7e8c0985fe36d3ef8ed1319b7230a2778079a9c4cb3ab2706a02b2d67d957fbb",
+          "localizedDescription": "InputStream Player 0.10.03 (build 156)\n\nNovedades:\n- Reproducción de listas HLS cifradas con ClearKey en Android (ExoPlayer y mpv) e iOS (mpv): canales en directo y contenidos con protección AES-CBC con patrón (fMP4/CMAF) o MPEG-TS.\n- Se admiten listas cuyo descriptor de clave llega solo con el identificador y cuyo servidor de licencias devuelve un IV fijo para el canal.\n- Mejoras de estabilidad del reproductor: la descarga y descifrado de segmentos sobrevive a los refrescos de las listas en directo.\n- Android: la sesión ClearKey funciona también cuando la pista no declara datos de inicialización DRM; el motor mpv arranca vídeo también en emuladores.\n- Incluye una utilidad de línea de comandos para descargar streams HLS SAMPLE-AES/AES-128 con clave ClearKey.\n\nSe recomienda actualizar a esta versión si usabas listas HLS cifradas con ClearKey."
+        },
+        {
           "version": "0.10.02",
           "date": "2026-12-20",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.02/InputStreamPlayer-iOS-0.10.02-155-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "d169033b2dbea009801eb10d2abdab1641154ebc0938df60ba62de062238cc93",
           "localizedDescription": "**English**\n\n- Stremio-style loading overlay, unified info dialog on Android and an always-visible frame rate row.\n\n**Español**\n\n- Pantalla de carga estilo Stremio, diálogo de información unificado en Android y fila de fotogramas por segundo siempre visible."
-        },
-        {
-          "version": "0.9.1",
-          "date": "2026-09-30",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.1/InputStreamPlayer-iOS-0.9.1-55-unsigned.ipa",
-          "size": 16368568,
-          "minOSVersion": "16.0",
-          "sha256": "055a176a70c3728bcc0c0c5ab782ef7a7769f1fdb65a8e644da3bd19275a0a60",
-          "localizedDescription": "**English**\n\n- Settings → Updates → \"Check for updates\"; the updater now explains errors.\n\n**Español**\n\n- Ajustes → Actualizaciones → «Buscar actualizaciones»; el actualizador explica ahora los errores."
         }
       ]
     }

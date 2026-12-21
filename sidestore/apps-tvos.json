@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.10.03",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.03/InputStreamPlayer-tvOS-0.10.03-156-unsigned.ipa",
+          "size": 20214045,
+          "minOSVersion": "16.0",
+          "sha256": "5aa81d9a3ab1613dc9d43a2417c77706fa4157159611362813e1aeecad3a14f2",
+          "localizedDescription": "InputStream Player 0.10.03 (build 156)\n\nNovedades:\n- Reproducción de listas HLS cifradas con ClearKey en Android (ExoPlayer y mpv) e iOS (mpv): canales en directo y contenidos con protección AES-CBC con patrón (fMP4/CMAF) o MPEG-TS.\n- Se admiten listas cuyo descriptor de clave llega solo con el identificador y cuyo servidor de licencias devuelve un IV fijo para el canal.\n- Mejoras de estabilidad del reproductor: la descarga y descifrado de segmentos sobrevive a los refrescos de las listas en directo.\n- Android: la sesión ClearKey funciona también cuando la pista no declara datos de inicialización DRM; el motor mpv arranca vídeo también en emuladores.\n- Incluye una utilidad de línea de comandos para descargar streams HLS SAMPLE-AES/AES-128 con clave ClearKey.\n\nSe recomienda actualizar a esta versión si usabas listas HLS cifradas con ClearKey."
+        },
+        {
           "version": "0.10.02",
           "date": "2026-12-20",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.02/InputStreamPlayer-tvOS-0.10.02-155-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "70c2f784d4188681cbd176c20a3cffc75e57ce3db0cab4b71dba7ff753e3d35d",
           "localizedDescription": "**English**\n\n- Stremio-style loading overlay, unified info dialog on Android and an always-visible frame rate row.\n\n**Español**\n\n- Pantalla de carga estilo Stremio, diálogo de información unificado en Android y fila de fotogramas por segundo siempre visible."
-        },
-        {
-          "version": "0.9.1",
-          "date": "2026-09-30",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.1/InputStreamPlayer-tvOS-0.9.1-55-unsigned.ipa",
-          "size": 18678417,
-          "minOSVersion": "16.0",
-          "sha256": "00c3397858af7f428a52c624fc0b1df7424ee7c1e1a14d1e9c95c8869d552c66",
-          "localizedDescription": "**English**\n\n- Settings → Updates → \"Check for updates\"; the updater now explains errors.\n\n**Español**\n\n- Ajustes → Actualizaciones → «Buscar actualizaciones»; el actualizador explica ahora los errores."
         }
       ]
     }
