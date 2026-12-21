@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.10.04",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.04/InputStreamPlayer-tvOS-0.10.04-157-unsigned.ipa",
+          "size": 20214042,
+          "minOSVersion": "16.0",
+          "sha256": "300a8e33ae36fea2a4f0672acfb8fccd560e0d3d819f3555c9ebe4c564851cfd",
+          "localizedDescription": "Búsqueda sin títulos repetidos: con varios addons instalados, un mismo título ya no aparece dos veces en los resultados (iOS y Android)."
+        },
+        {
           "version": "0.10.03",
           "date": "2026-12-21",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.03/InputStreamPlayer-tvOS-0.10.03-156-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "30ddc098428376219198901b0e26be4e72e2024c4cf16e55c6054c8a2e213dcc",
           "localizedDescription": "**English**\n\n- Trakt is updated as soon as the video ends.\n\n**Español**\n\n- Trakt se actualiza en cuanto termina el vídeo."
-        },
-        {
-          "version": "0.9.2",
-          "date": "2026-09-30",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.2/InputStreamPlayer-tvOS-0.9.2-56-unsigned.ipa",
-          "size": 18696156,
-          "minOSVersion": "16.0",
-          "sha256": "70c2f784d4188681cbd176c20a3cffc75e57ce3db0cab4b71dba7ff753e3d35d",
-          "localizedDescription": "**English**\n\n- Stremio-style loading overlay, unified info dialog on Android and an always-visible frame rate row.\n\n**Español**\n\n- Pantalla de carga estilo Stremio, diálogo de información unificado en Android y fila de fotogramas por segundo siempre visible."
         }
       ]
     }
