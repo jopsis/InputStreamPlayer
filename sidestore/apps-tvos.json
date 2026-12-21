@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.10.05",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.05/InputStreamPlayer-tvOS-0.10.05-158-unsigned.ipa",
+          "size": 20222583,
+          "minOSVersion": "16.0",
+          "sha256": "0891669e0fb56e52c351590eea0ec9220774c990e394d054a1a87b9f2c1420f5",
+          "localizedDescription": "Búsqueda sin títulos repetidos en otro idioma: si un addon da una serie o película con el título en castellano y otro con el título original, ahora se muestra una sola vez (iOS y Android)."
+        },
+        {
           "version": "0.10.04",
           "date": "2026-12-21",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.04/InputStreamPlayer-tvOS-0.10.04-157-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "727b1fd5cb12dc55aaf03ea62e98434bc14f547341c94e58bec93e0b80d2db01",
           "localizedDescription": "**English**\n\n- Synopses in your language, via TMDb.\n\n**Español**\n\n- Sinopsis en tu idioma, mediante TMDb."
-        },
-        {
-          "version": "0.9.3",
-          "date": "2026-09-30",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.3/InputStreamPlayer-tvOS-0.9.3-57-unsigned.ipa",
-          "size": 18698935,
-          "minOSVersion": "16.0",
-          "sha256": "30ddc098428376219198901b0e26be4e72e2024c4cf16e55c6054c8a2e213dcc",
-          "localizedDescription": "**English**\n\n- Trakt is updated as soon as the video ends.\n\n**Español**\n\n- Trakt se actualiza en cuanto termina el vídeo."
         }
       ]
     }
