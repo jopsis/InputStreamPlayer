@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.11.00",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.11.00/InputStreamPlayer-tvOS-0.11.00-159-unsigned.ipa",
+          "size": 20316220,
+          "minOSVersion": "16.0",
+          "sha256": "444ab9703dd22db1407ee1cefdc658168241acba1921ed5f922461915c566999",
+          "localizedDescription": "Gestión remota (nueva, apagada de serie): en Ajustes puedes activarla y dar tu ID a un administrador de confianza para que te añada, cambie o quite listas, guías y addons. El mismo ID sirve para todos tus dispositivos.\nNo ve lo que añades tú. Lo gestionado se puede desactivar, y desaparece si sales."
+        },
+        {
           "version": "0.10.05",
           "date": "2026-12-21",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.10.05/InputStreamPlayer-tvOS-0.10.05-158-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "1484abb129c352daec021878dba20ee4cf4ffa77311ee39fbff52fd4234bde81",
           "localizedDescription": "**English**\n\n- Recently watched row in Addons; universal Android APK; catch-up window; iOS guide scrolls by dragging.\n\n**Español**\n\n- Fila «Vistos recientemente» en Addons; APK universal de Android; ventana de catchup; la guía de iOS se mueve arrastrando."
-        },
-        {
-          "version": "0.9.4",
-          "date": "2026-10-01",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.4/InputStreamPlayer-tvOS-0.9.4-58-unsigned.ipa",
-          "size": 18733143,
-          "minOSVersion": "16.0",
-          "sha256": "727b1fd5cb12dc55aaf03ea62e98434bc14f547341c94e58bec93e0b80d2db01",
-          "localizedDescription": "**English**\n\n- Synopses in your language, via TMDb.\n\n**Español**\n\n- Sinopsis en tu idioma, mediante TMDb."
         }
       ]
     }
