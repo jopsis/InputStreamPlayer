@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.12.01",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.01/InputStreamPlayer-tvOS-0.12.01-161-unsigned.ipa",
+          "size": 20464614,
+          "minOSVersion": "16.0",
+          "sha256": "8cff84ce96c56300525512606209663e4432dbebfe2d4a7ecb4e23a1bad898a5",
+          "localizedDescription": "**Novedades**\n- Los enlaces de Usenet ya se pueden descargar para verlos sin conexión. La descarga se reanuda donde iba, también tras cerrar la app, y se aparta mientras reproduces.\n- En iPhone y iPad estas descargas avanzan solo con la app abierta.\n\n**Arreglos**\n- Un enlace con varios idiomas muestra ahora la insignia de todos ellos.\n\nEste producto usa la API de TMDB, pero no está avalado ni certificado por TMDB."
+        },
+        {
           "version": "0.12.00",
           "date": "2026-12-23",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.00/InputStreamPlayer-tvOS-0.12.00-160-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "f03b158e7daf286fd3c6463a5eaae184a26b6f319b21a0b10df9b7cfbf65a76e",
           "localizedDescription": "**English**\n\n- Your Trakt lists in Addons; clearer buttons; filter links by add-on and HDR.\n\n**Español**\n\n- Tus listas de Trakt en Addons; botones más claros; enlaces filtrables por addon y HDR."
-        },
-        {
-          "version": "0.9.6",
-          "date": "2026-10-04",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.6/InputStreamPlayer-tvOS-0.9.6-60-unsigned.ipa",
-          "size": 18762241,
-          "minOSVersion": "16.0",
-          "sha256": "6806a134f5a71e60784e44d603c079a6b573c8bb01edd6f29c0b2682e79effe2",
-          "localizedDescription": "**English**\n\n- New option \"Use XDP DNS\" in Preferences › Network (off by default).\n\n**Español**\n\n- Nueva opción «Usar XDP DNS» en Preferencias › Red (desactivada por defecto)."
         }
       ]
     }
