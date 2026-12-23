@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.12.00",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.00/InputStreamPlayer-tvOS-0.12.00-160-unsigned.ipa",
+          "size": 20431533,
+          "minOSVersion": "16.0",
+          "sha256": "99a78c3c7af8ad0df5d4d26519d50fbdc6971e81dc9ca2fd52bf86f559d81293",
+          "localizedDescription": "**Novedades**\n- TMDB viene ahora con la app: tendencias, estrenos y series en emisión en la portada, con búsqueda y fichas en tu idioma. Se puede desactivar.\n- Al reproducir desde un addon, bajo el título se ven las insignias de calidad del enlace y el idioma que está sonando.\n- Los addons se actualizan solos al abrir la app.\n\n**Arreglos**\n- La nota ya no sale repetida en la ficha en Android.\n\nEste producto usa la API de TMDB, pero no está avalado ni certificado por TMDB."
+        },
+        {
           "version": "0.11.00",
           "date": "2026-12-22",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.11.00/InputStreamPlayer-tvOS-0.11.00-159-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "6806a134f5a71e60784e44d603c079a6b573c8bb01edd6f29c0b2682e79effe2",
           "localizedDescription": "**English**\n\n- New option \"Use XDP DNS\" in Preferences › Network (off by default).\n\n**Español**\n\n- Nueva opción «Usar XDP DNS» en Preferencias › Red (desactivada por defecto)."
-        },
-        {
-          "version": "0.9.5",
-          "date": "2026-10-01",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.5/InputStreamPlayer-tvOS-0.9.5-59-unsigned.ipa",
-          "size": 18734297,
-          "minOSVersion": "16.0",
-          "sha256": "1484abb129c352daec021878dba20ee4cf4ffa77311ee39fbff52fd4234bde81",
-          "localizedDescription": "**English**\n\n- Recently watched row in Addons; universal Android APK; catch-up window; iOS guide scrolls by dragging.\n\n**Español**\n\n- Fila «Vistos recientemente» en Addons; APK universal de Android; ventana de catchup; la guía de iOS se mueve arrastrando."
         }
       ]
     }
