@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.12.03",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.03/InputStreamPlayer-tvOS-0.12.03-163-unsigned.ipa",
+          "size": 20549604,
+          "minOSVersion": "16.0",
+          "sha256": "a341529fbf1a511a077ab82d610885a529c7cbe024f721ef408238e06374aa75",
+          "localizedDescription": "Novedades:\n- Cada enlace puede mostrar los datos reales del fichero: resolución, HDR, audio y subtítulos. En la tele se lee solo el enlace que tiene el foco (se puede desactivar en Preferencias); en el resto de dispositivos, al pulsar el botón (i) o manteniendo pulsado.\n- Android TV: ya se puede escribir en los campos de texto con el mando.\n- Apple TV: en la lista de add-ons el foco vuelve a bajar, y las filas de add-ons y fuentes se leen mejor."
+        },
+        {
           "version": "0.12.01",
           "date": "2026-12-23",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.01/InputStreamPlayer-tvOS-0.12.01-161-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "5da3944a55cc0939c57050f143919f3ebe8c33527caaa1992ccd71ef61f2f336",
           "localizedDescription": "**English**\n\n- New Live / On-demand selector, series grouped, resume and watched marks.\n\n**Español**\n\n- Nuevo selector Directo / Bajo demanda, series agrupadas, reanudar y marcas de visto."
-        },
-        {
-          "version": "0.9.7",
-          "date": "2026-10-07",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.7/InputStreamPlayer-tvOS-0.9.7-61-unsigned.ipa",
-          "size": 18786264,
-          "minOSVersion": "16.0",
-          "sha256": "f03b158e7daf286fd3c6463a5eaae184a26b6f319b21a0b10df9b7cfbf65a76e",
-          "localizedDescription": "**English**\n\n- Your Trakt lists in Addons; clearer buttons; filter links by add-on and HDR.\n\n**Español**\n\n- Tus listas de Trakt en Addons; botones más claros; enlaces filtrables por addon y HDR."
         }
       ]
     }
