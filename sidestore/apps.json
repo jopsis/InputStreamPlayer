@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.12.04",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.04/InputStreamPlayer-iOS-0.12.04-164-unsigned.ipa",
+          "size": 21637278,
+          "minOSVersion": "16.0",
+          "sha256": "c4f7c636814000f5c3ee7ba9f31f078111fa988501483aa3684e4a1bcfc8937f",
+          "localizedDescription": "Al ver los datos reales de un enlace ya no se pierden las etiquetas de idiomas y subtítulos."
+        },
+        {
           "version": "0.12.03",
           "date": "2026-12-23",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.03/InputStreamPlayer-iOS-0.12.03-163-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "ff28a1b7198522527deb4c75323849142cccd0e9715d5f873a629e9657d1c034",
           "localizedDescription": "**English**\n\n- Android TV: scrollable channel information. Configurable buffer for live and on-demand.\n\n**Español**\n\n- Android TV: información del canal desplazable. Buffer configurable para directo y bajo demanda."
-        },
-        {
-          "version": "0.9.8",
-          "date": "2026-10-07",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.8/InputStreamPlayer-iOS-0.9.8-62-unsigned.ipa",
-          "size": 16544980,
-          "minOSVersion": "16.0",
-          "sha256": "92bf005f67e9e0776d993cdaa7b8c2ca5debb4de673d0be21624289d8f18b5e0",
-          "localizedDescription": "**English**\n\n- New Live / On-demand selector, series grouped, resume and watched marks.\n\n**Español**\n\n- Nuevo selector Directo / Bajo demanda, series agrupadas, reanudar y marcas de visto."
         }
       ]
     }
