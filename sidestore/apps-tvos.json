@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.12.05",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.05/InputStreamPlayer-tvOS-0.12.05-165-unsigned.ipa",
+          "size": 20555141,
+          "minOSVersion": "16.0",
+          "sha256": "4263fe3ee07aea8b1abb14bd92b45bbe38646123fdc9d6f03612360586581aea",
+          "localizedDescription": "Corregido: en algunos aparatos no aparecía el add-on TMDB que viene con la app."
+        },
+        {
           "version": "0.12.04",
           "date": "2026-12-24",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.04/InputStreamPlayer-tvOS-0.12.04-164-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "d5287f157dd695470bc35a999223da8be94d88ac0540930c487e7e1af67e1335",
           "localizedDescription": "**English**\n\n- JSON catalogs of movies and series are supported.\n\n**Español**\n\n- Se admiten catálogos JSON de películas y series."
-        },
-        {
-          "version": "0.9.9",
-          "date": "2026-10-08",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.9/InputStreamPlayer-tvOS-0.9.9-63-unsigned.ipa",
-          "size": 18850027,
-          "minOSVersion": "16.0",
-          "sha256": "337b4d2b54ce53350a4eb18008e13fefc071146797538d31c714e7bd134a0754",
-          "localizedDescription": "**English**\n\n- Android TV: scrollable channel information. Configurable buffer for live and on-demand.\n\n**Español**\n\n- Android TV: información del canal desplazable. Buffer configurable para directo y bajo demanda."
         }
       ]
     }
