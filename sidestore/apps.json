@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.12.07",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.07/InputStreamPlayer-iOS-0.12.07-167-unsigned.ipa",
+          "size": 21645700,
+          "minOSVersion": "16.0",
+          "sha256": "50effbb100bdc912fa3174a9121bac8bbb0a4b56161745d37639fa04f4ba9098",
+          "localizedDescription": "Arreglo: los enlaces Usenet con NZB muy grandes (contenidos de cientos de GB) ya se abren correctamente en Android, iOS, tvOS y macOS. Antes podían fallar con «El NZB no es válido» al preparar la reproducción.\n\nTambién mejora el análisis y la descarga de esos NZB."
+        },
+        {
           "version": "0.12.06",
           "date": "2026-12-31",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.06/InputStreamPlayer-iOS-0.12.06-166-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "08bde45ae9d331ad8ef2da907ebdfddfd6294b73e881dd732092531c94530c82",
           "localizedDescription": "**English**\n\n- Series synopsis and a cleaner title page.\n\n**Español**\n\n- Sinopsis de la serie y ficha más limpia."
-        },
-        {
-          "version": "0.9.11",
-          "date": "2026-10-08",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.11/InputStreamPlayer-iOS-0.9.11-65-unsigned.ipa",
-          "size": 16621480,
-          "minOSVersion": "16.0",
-          "sha256": "62445d75f1a8063e7b59ce6a5ed877f4b8dbcf86406301dcbc8c15da0de6bb3b",
-          "localizedDescription": "**English**\n\n- Trailer button in Addons; Spanish weekday names in the guide.\n\n**Español**\n\n- Botón «Tráiler» en Addons; días de la semana en español en la guía."
         }
       ]
     }
