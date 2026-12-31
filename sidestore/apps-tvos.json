@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.12.06",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.06/InputStreamPlayer-tvOS-0.12.06-166-unsigned.ipa",
+          "size": 20561577,
+          "minOSVersion": "16.0",
+          "sha256": "90eea93f5dea22bec3e733ab108e3ea196e7f1553020ba9be47b6f56a1e87800",
+          "localizedDescription": "Mejoras de estabilidad y rendimiento en la reproducción."
+        },
+        {
           "version": "0.12.05",
           "date": "2026-12-30",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.05/InputStreamPlayer-tvOS-0.12.05-165-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "998ac4da5fa1da6d42f631c7944d7c30f84c0ec39304ce6e976661a56d79ccd7",
           "localizedDescription": "**English**\n\n- Trailer button in Addons; Spanish weekday names in the guide.\n\n**Español**\n\n- Botón «Tráiler» en Addons; días de la semana en español en la guía."
-        },
-        {
-          "version": "0.9.10",
-          "date": "2026-10-08",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.10/InputStreamPlayer-tvOS-0.9.10-64-unsigned.ipa",
-          "size": 18857390,
-          "minOSVersion": "16.0",
-          "sha256": "d5287f157dd695470bc35a999223da8be94d88ac0540930c487e7e1af67e1335",
-          "localizedDescription": "**English**\n\n- JSON catalogs of movies and series are supported.\n\n**Español**\n\n- Se admiten catálogos JSON de películas y series."
         }
       ]
     }

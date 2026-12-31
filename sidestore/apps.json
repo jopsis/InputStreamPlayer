@@ -13,6 +13,15 @@
       "tintColor": "14B85C",
       "versions": [
         {
+          "version": "0.12.06",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.06/InputStreamPlayer-iOS-0.12.06-166-unsigned.ipa",
+          "size": 21641417,
+          "minOSVersion": "16.0",
+          "sha256": "5641338b2d6eb169186896903e7b6790aa3ae2b34e251713b1d35e8ba2d1a3b1",
+          "localizedDescription": "Mejoras de estabilidad y rendimiento en la reproducción."
+        },
+        {
           "version": "0.12.05",
           "date": "2026-12-30",
           "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.12.05/InputStreamPlayer-iOS-0.12.05-165-unsigned.ipa",
@@ -902,15 +911,6 @@
           "minOSVersion": "16.0",
           "sha256": "62445d75f1a8063e7b59ce6a5ed877f4b8dbcf86406301dcbc8c15da0de6bb3b",
           "localizedDescription": "**English**\n\n- Trailer button in Addons; Spanish weekday names in the guide.\n\n**Español**\n\n- Botón «Tráiler» en Addons; días de la semana en español en la guía."
-        },
-        {
-          "version": "0.9.10",
-          "date": "2026-10-08",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.10/InputStreamPlayer-iOS-0.9.10-64-unsigned.ipa",
-          "size": 16557458,
-          "minOSVersion": "16.0",
-          "sha256": "a773514402cddf747993ed4a17e8c5bff72dc82688be3bbf242f020ec6d03812",
-          "localizedDescription": "**English**\n\n- JSON catalogs of movies and series are supported.\n\n**Español**\n\n- Se admiten catálogos JSON de películas y series."
         }
       ]
     }
